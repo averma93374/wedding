@@ -1,4 +1,4 @@
-# Shivam & Priya Wedding Website
+# Ajay & Srishti Wedding Website
 
 Royal Indian wedding invitation website for GitHub Pages.
 
