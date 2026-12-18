@@ -1,4 +1,4 @@
-const target = new Date('2027-01-26T00:00:00+05:30').getTime();
+const target = new Date('2027-02-10T00:00:00+05:30').getTime();
 function updateCountdown(){
   const now=Date.now(), diff=Math.max(0,target-now);
   const days=Math.floor(diff/86400000), hours=Math.floor(diff/3600000)%24, minutes=Math.floor(diff/60000)%60, seconds=Math.floor(diff/1000)%60;
